@@ -1,2 +1,2 @@
 # link
-dashboard.html
+index.html
